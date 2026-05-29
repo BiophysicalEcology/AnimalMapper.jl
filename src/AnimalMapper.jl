@@ -1,0 +1,3 @@
+module AnimalMapper
+
+end

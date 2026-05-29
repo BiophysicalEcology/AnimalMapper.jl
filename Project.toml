@@ -1,0 +1,9 @@
+name = "AnimalMapper"
+uuid = "00000000-0000-0000-0000-000000000001"
+authors = ["Mike Kearney <m.kearney@unimelb.edu.au>"]
+version = "0.1.0"
+
+[deps]
+
+[compat]
+julia = "1.9"
